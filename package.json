@@ -1,0 +1,9 @@
+{
+  "name": "com.winterrks.sound-engine",
+  "displayName": "Night Signal",
+  "version": "1.0.0",
+  "unity": "6000.3",
+  "description": "A quiet stereo loop and two soft cues using Unity audio.",
+  "author": { "name": "Winterrks" },
+  "dependencies": { "com.unity.modules.audio": "1.0.0" }
+}
