@@ -7,5 +7,3 @@ Add the Winterrks.NightSignal component to one scene object with an active Audio
 ## Production
 
 The 30 second stereo loop uses whole cycles of each tone and periodically filtered noise. PCM import preserves the sample boundaries. The two event cues are separate from the loop.
-
-See AGENTS.md for production credits.
